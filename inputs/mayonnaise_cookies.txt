@@ -1,5 +1,6 @@
 servings = '3 dozen'
-form = 'Cookies, Condiments'
+form = 'Cookies'
+flavors = 'Condiments'
 
 recipe = """
 Bake at 350F, for 12 minutes

@@ -1,0 +1,22 @@
+servings = '~4 dozen'
+form = 'Cookies'
+flavors = 'Chocolate'
+
+recipe = """
+Bake at 350 for 10-12 minutes
+	Roll each cookie in powdered sugar
+		Cover is cling wrap, refrigerate 4+ hours
+			Combine
+				Mix
+					Add 1 at a time
+						Mix
+							1 cup cocoa powder
+							1 3/4 cup sugar
+							1/2 cup vegtable oil
+						4 eggs
+					2 teaspoons vanilla extract
+				Mix
+					2 cups flour
+					2 teaspoons baking powder
+					3/4 teaspoon salt
+"""
